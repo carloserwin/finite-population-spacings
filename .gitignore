@@ -53,3 +53,6 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Intermediate simulation checkpoint (the final CSV is tracked)
+/RES/interval_checkpoint.csv
